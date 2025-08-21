@@ -5,8 +5,7 @@ An innovative approach using **vocal biomarkers** to detect and monitor COVID-19
 ---
 
 ## Authors
-- @Dipin-Raj  
-- @Merry K P  
+- @Dipin-Raj
 
 ---
 
@@ -34,7 +33,7 @@ These models classify **COVID-19 positive and negative cases**, enabling **rapid
 - Spectrograms, MFCCs, and time-frequency features extracted from audio recordings.  
 
 <p align="center">
-  <img src="https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/Cycle.png" width="500"/>
+  <img src="https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/Cycle.png" width="400"/>
 </p>
 
 ### 3. Model Training
@@ -42,7 +41,7 @@ These models classify **COVID-19 positive and negative cases**, enabling **rapid
 - **Optuna** used for hyperparameter tuning to maximize accuracy, recall, and F1 score.  
 
 <p align="center">
-  <img src="https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/methodology.png" width="500"/>
+  <img src="https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/methodology.png" width="400"/>
 </p>
 
 ---
