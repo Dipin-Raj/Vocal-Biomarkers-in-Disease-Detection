@@ -1,11 +1,11 @@
-# Harmonizing Health: Vocal Biomarkers in COVID-19 Detection 🎤🧬
+# Harmonizing Health: Vocal Biomarkers in COVID-19 Detection 🧬
 
 An innovative approach using **vocal biomarkers** to detect and monitor COVID-19 and other respiratory diseases. By analyzing subtle changes in voice and respiratory sounds, this system provides a **non-invasive, fast, and scalable diagnostic solution**.
 
 ---
 
 ## Authors
-- @Dipin-Raj
+- [@Dipin-Raj](https://github.com/Dipin-Raj)
 
 ---
 
