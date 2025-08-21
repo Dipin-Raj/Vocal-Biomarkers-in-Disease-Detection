@@ -1,73 +1,98 @@
 # Harmonizing Health: Vocal Biomarkers in COVID-19 Detection 🎤🧬
 
-An innovative approach using **vocal biomarkers** to detect and monitor COVID-19 and other respiratory diseases. The system captures and analyzes subtle changes in voice and respiratory sounds to provide a **non-invasive, fast, and scalable diagnostic tool**.
+An innovative approach using **vocal biomarkers** to detect and monitor COVID-19 and other respiratory diseases. By analyzing subtle changes in voice and respiratory sounds, this system provides a **non-invasive, fast, and scalable diagnostic solution**.
 
 ---
 
 ## Authors
-- @Dipin-Raj   
+- @Dipin-Raj  
+- @Merry K P  
 
 ---
 
 ## Abstract
-Vocal biomarkers are emerging as a **powerful, non-contact method** for detecting respiratory diseases. This project leverages **deep learning architectures** and audio signal analysis (MFCCs, spectrograms) to identify patterns in voice recordings linked to COVID-19.  
+Vocal biomarkers are emerging as a **powerful, non-contact method** for detecting respiratory illnesses. Leveraging **deep learning architectures** and audio signal analysis (MFCCs, spectrograms), the system identifies patterns in voice recordings linked to COVID-19.  
 
-The system aims to **enhance early detection**, improve remote monitoring, and provide a **reliable complement to traditional medical diagnostics**.
+It aims to **enhance early detection**, support remote monitoring, and provide a **reliable complement to traditional diagnostics**.
 
 ---
 
 ## System Overview
-The project employs deep learning models including **CNN, DNN, RNN, LSTM, GRU**, and **LGBM**, optimized with **Optuna** for hyperparameter tuning. Audio features such as **spectrograms, Mel Frequency Cepstral Coefficients (MFCCs), and time-frequency characteristics** serve as input to the models.  
+The system uses **CNN, DNN, RNN, LSTM, GRU, and LGBM**, optimized with **Optuna**. Features such as **spectrograms, MFCCs, and time-frequency characteristics** are extracted from cough and voice recordings.  
 
-The models classify voice and cough recordings from COVID-19 positive and negative patients, enabling **rapid, remote, and non-invasive screening**.
+These models classify **COVID-19 positive and negative cases**, enabling **rapid, remote screening**.
 
 ---
 
 ## Methodology
 
 ### 1. Data Collection & Preprocessing
-- Voice and respiratory sounds collected from COVID-19 positive and negative cases.  
-- Noise removal, normalization, and augmentation applied for consistency and robustness.  
+- Respiratory sounds collected from COVID-19 positive and negative patients.  
+- Noise removal, normalization, and augmentation applied to enhance **data quality and model robustness**.
 
 ### 2. Feature Extraction
-- Spectrograms, MFCCs, and time-frequency features derived from respiratory sounds.  
+- Spectrograms, MFCCs, and time-frequency features extracted from audio recordings.  
 
-![Cycle of Detection](https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/Cycle.png)
+<p align="center">
+  <img src="https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/Cycle.png" width="500"/>
+</p>
 
 ### 3. Model Training
-- Models: CNN, DNN, RNN, GRU, LSTM, LGBM  
-- Optimized with **Optuna** and validated using **k-fold cross-validation**  
-- Performance measured using **accuracy, recall, F1 score, and confusion matrices**  
+- Deep learning models trained with **cross-validation** for better generalization.  
+- **Optuna** used for hyperparameter tuning to maximize accuracy, recall, and F1 score.  
 
-![Methodology](https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/methodology.png)
+<p align="center">
+  <img src="https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/methodology.png" width="500"/>
+</p>
 
 ---
 
 ## Results
-The models achieved **high accuracy and reliability** in differentiating COVID-19 positive from negative cases. CNN and DNN showed the best validation metrics, while LSTM and LGBM were effective in handling sequential respiratory features.
 
-### Sample Outputs
-- **Spectrogram Example**  
-![Spectrogram](https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/SPECTO_1.png)
+The models achieved **strong accuracy and reliability** in differentiating COVID-19 positive and negative cases.
 
-- **Sound Wave Example**  
-![Sound Wave](https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/WAVE_1.png)
+### Algorithm Performance Comparison
 
-- **Interactive LSTM Results**: [View HTML Output](https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/RESULT/LSTM_COV_RESULT.html)
+| Algorithm | Accuracy | VAL ACC | Recall | F1_Score |
+|-----------|---------|---------|--------|----------|
+| CNN       | 0.88    | 0.83    | 0.84   | 0.85     |
+| DNN       | 0.86    | 0.80    | 0.82   | 0.84     |
+| GRU       | 0.78    | 0.79    | 0.00   | 0.00     |
+| LGBM      | 0.80    | 0.78    | 0.94   | 0.88     |
+| LSTM      | 0.82    | 0.80    | 0.96   | 0.89     |
+| RNN       | 0.87    | 0.80    | 0.18   | 0.26     |
+
+### Sample Audio Features
+
+<p align="center">
+  <img src="https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/SPECTO_1.png" width="450"/>
+  <br>Spectrogram Example
+</p>
+
+<p align="center">
+  <img src="https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/IMAGES/WAVE_1.png" width="450"/>
+  <br>Sound Wave Example
+</p>
+
+- **Interactive LSTM Results:** [View HTML Output](https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/RESULT/LSTM_COV_RESULT.html)
 
 ---
 
 ## Conclusion
-This project demonstrates the **potential of vocal biomarkers** as a **non-invasive, efficient diagnostic tool** for COVID-19 and respiratory diseases.  
+This study demonstrates the **power of vocal biomarkers** as a **non-invasive, accurate diagnostic tool**. By combining **deep learning and audio analysis**, it enables:
 
-By combining **deep learning with audio analysis**, it lays the groundwork for **future smartphone applications**, enabling real-time personal health monitoring and early intervention.
+- Early detection of COVID-19 and other respiratory diseases  
+- Remote monitoring for healthcare providers  
+- Foundation for smartphone-based personal health applications  
+
+Future work includes expanding datasets, improving models, and integrating **mobile app deployment** for real-time monitoring.
 
 ---
 
 ## Code
-The full codebase for **COVID-19 Vocal Biomarkers Detection** is available in this repository.  
+The full codebase for **COVID-19 Vocal Biomarkers Detection** is available in this repository.
 
 ---
 
 ## Documentation
-Refer to the complete project documentation for **detailed methodology, model architectures, and experimental results**.
+Refer to the full documentation for detailed methodology, implementation steps, and experimental results.
