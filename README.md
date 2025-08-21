@@ -74,8 +74,6 @@ The models achieved **strong accuracy and reliability** in differentiating COVID
   <br>Sound Wave Example
 </p>
 
-- **Interactive LSTM Results:** [View HTML Output](https://github.com/Dipin-Raj/Vocal-Biomarkers-in-Disease-Detection/blob/main/COV_19/RESULT/LSTM_COV_RESULT.html)
-
 ---
 
 ## Conclusion
